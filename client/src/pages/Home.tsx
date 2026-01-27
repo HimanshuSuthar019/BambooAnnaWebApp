@@ -4,7 +4,7 @@ import { ProductCard } from "@/components/ProductCard";
 import { ContactForm } from "@/components/ContactForm";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
-import { ArrowDown, Check, Sprout, Heart, Recycle } from "lucide-react";
+import { ArrowDown, Check, Sprout, Heart, Recycle, Leaf } from "lucide-react";
 
 export default function Home() {
   const { data: products, isLoading } = useProducts();
